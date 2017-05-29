@@ -31,8 +31,8 @@ FluctSDKの導入ができていない場合は、[SDKの導入方法](https://g
 AdMob/DFPの導入手順に沿って、バナー広告もしくはインタースティシャル広告を設置してください。  
 設定項目は下記のようになっております。
 
-* Select Network: Custom Event
-* Parameter: 弊社より発行したMediaID(例: 0000000108)
+* Select Network: `Custom Event`
+* Parameter: 弊社より発行したMediaID(例: `0000000108`)
 * Label: 任意の文字列
 * Class Name
   * バナー: `FSSCustomEventBanner`
