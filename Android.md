@@ -40,6 +40,14 @@ dependencies {
 
 AdMob/DFPの導入手順に沿って、バナー広告もしくはインタースティシャル広告を設置してください。  
 ステップ1でお渡しした 広告ユニットID / コード を設定することで、FluctSDKを介して広告が表示されます。
+設定項目は下記のようになっております。
+
+* Select Network: `Custom Event`
+* Parameter: 弊社より発行したMediaID(例: `0000000108`)
+* Label: 任意の文字列
+* Class Name
+  * バナー: `jp.fluct.customevent.FluctCustomEventBanner`
+  * インタースティシャル: `jp.fluct.customevent.FluctCustomEventInterstitial`
 
 - AdMob
 	- [バナー広告](https://developers.google.com/mobile-ads-sdk/docs/admob/android/banner?hl=ja)
