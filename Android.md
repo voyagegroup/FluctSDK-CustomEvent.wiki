@@ -40,6 +40,14 @@ dependencies {
 
 AdMob/DFPの導入手順に沿って、バナー広告もしくはインタースティシャル広告を設置してください。  
 ステップ1でお渡しした 広告ユニットID / コード を設定することで、FluctSDKを介して広告が表示されます。
+- AdMob
+	- [バナー広告](https://developers.google.com/mobile-ads-sdk/docs/admob/android/banner?hl=ja)
+	- [インタースティシャル広告](https://developers.google.com/mobile-ads-sdk/docs/admob/android/interstitial?hl=ja)
+- DFP
+	- [バナー広告](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/banner?hl=ja)
+	- [インタースティシャル広告](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/interstitial?hl=ja)
+
+
 設定項目は下記のようになっております。
 
 * Select Network: `Custom Event`
@@ -48,11 +56,3 @@ AdMob/DFPの導入手順に沿って、バナー広告もしくはインター�
 * Class Name
   * バナー: `jp.fluct.customevent.FluctCustomEventBanner`
   * インタースティシャル: `jp.fluct.customevent.FluctCustomEventInterstitial`
-
-- AdMob
-	- [バナー広告](https://developers.google.com/mobile-ads-sdk/docs/admob/android/banner?hl=ja)
-	- [インタースティシャル広告](https://developers.google.com/mobile-ads-sdk/docs/admob/android/interstitial?hl=ja)
-- DFP
-	- [バナー広告](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/banner?hl=ja)
-	- [インタースティシャル広告](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/interstitial?hl=ja)
-
